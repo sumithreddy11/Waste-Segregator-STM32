@@ -1,10 +1,4 @@
 #include <Servo.h>
-
-
-
-
-
-
 #define SERVO_PIN PA8      
 #define SOIL_PIN  PA0     
 
